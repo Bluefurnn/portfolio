@@ -1,0 +1,32 @@
+[
+  {
+    "id": "momentum",
+    "name": "Momentum Website Builder - Semantics, Graph, Content",
+    "description": "Schema.org oriented website builder SaaS",
+    "daterange": "2015 - present"
+  },
+  {
+    "id": "biz360",
+    "name": "Biz360 Solutions - All Small Business Needs",
+    "description": "Small business all in one solutions",
+    "daterange": "2013 - 2024"
+  },
+  {
+    "id": "dims",
+    "name": "Direct Input Managment System - New Kind of CMS",
+    "description": "Design-focused projects including prototypes and interfaces.",
+    "daterange": "2013 - 2017"
+  },
+  {
+    "id": "alteredge",
+    "name": "Alteredge - Digital Agency",
+    "description": "Projects focused on frontend & backend web apps.",
+    "daterange": "2012 - 2016"
+  },
+  {
+    "id": "misc",
+    "name": "Other Stuff - What else I've been up to",
+    "description": "Projects focused on frontend & backend web apps.",
+    "daterange": "past - present"
+  }
+]

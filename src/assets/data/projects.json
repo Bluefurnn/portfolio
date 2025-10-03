@@ -1,0 +1,30 @@
+[
+  {
+    "id": "alteredge-portfolio",
+    "title": "Alteredge Portfolio Website",
+    "category": "alteredge",
+    "hero": "https://picsum.photos/seed/picsum/900/400",
+    "image": "https://picsum.photos/seed/picsum/400/200",
+    "description": "My personal portfolio built with Vue 3 and Tailwind.",
+    "link": "/alteredge/alteredge-portfolio",
+    "content": [
+      {
+        "type": "text",
+        "value": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum."
+      },
+      { "type": "image", "value": "https://picsum.photos/seed/picsum/400/400" },
+
+      { "type": "subtitle", "value": "Lincluding versions of Lorem Ipsum" },
+      {
+        "type": "text",
+        "value": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum."
+      },
+      { "type": "embed", "value": "https://www.youtube.com/embed/CmzKQ3PSrow?si=hCC_9mw6jLaqV2KP" },
+      { "type": "video", "value": "/videos/portfolio-demo.mp4" }
+    ],
+    "technologies": ["Vue 3", "Tailwind", "GSAP"],
+    "software": ["VSCode", "Figma"],
+    "role": "Frontend Developer / UI Designer",
+    "tasks": ["Design", "Development", "Animations"]
+  }
+]
